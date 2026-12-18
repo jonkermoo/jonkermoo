@@ -6,8 +6,6 @@ i've touched [distributed systems](https://github.com/jonkermoo/interviewlab), [
 
 off the computer, i bench 295 and ride a zx6r.
 
-i like to larp algo trading
-
 **like** &nbsp; go<br>
 **use** &nbsp; python, typescript, sql, swift, luau<br>
 **can use** &nbsp; docker, postgres, redis, react, next.js, node, fastapi, supabase, github actions, opencv, numpy<br>
