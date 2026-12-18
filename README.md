@@ -2,8 +2,6 @@
 
 i go to maryland and interned at ibm. i make games, mess with a raspberry pi, and start too many repos.
 
-**roblox** &nbsp; i'm making a game where you run over your friends.<br>
-**the pi** &nbsp; sits at home logging the power grid, collecting market data, and watching listings so i don't have to.
 
 #### rabbit holes
 
