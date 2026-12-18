@@ -1,24 +1,13 @@
 ### hi, i'm johnny
 
-i go to maryland and interned at ibm. i make games, mess with a raspberry pi, and start too many repos.
+i interned at ibm and go to umd. i like data, mess with a raspberry pi, make roblox games, and start too many repos.
 
-
-#### rabbit holes
-
-- **audio forensics** &nbsp; power lines hum, and recordings pick it up. i tried to [date youtube clips](https://github.com/jonkermoo/enfmatch) with it. got 1 out of 4.
-- **rag** &nbsp; [ask a textbook a question](https://github.com/jonkermoo/lexra), get an answer and the page number.
-- **system design** &nbsp; a [shared code editor](https://github.com/jonkermoo/interviewlab) that stays in sync across servers.
-- **computer vision** &nbsp; [finding potholes](https://github.com/jonkermoo/road-ai) in live video.
-- **local models** &nbsp; got a 35b running on my laptop. i know what a kv cache is now.
-- **ai infra** &nbsp; evals, guardrails, mcp servers. the unglamorous part.
-- **apis** &nbsp; job boards, marketplaces, prediction markets. mostly i collect rate limits.
-- **bluetooth** &nbsp; phones that notice each other without gps. harder than it sounds.
-
-#### tools
+i've touched [distributed systems](https://github.com/jonkermoo/interviewlab), [forensic signal processing](https://github.com/jonkermoo/enfmatch), [computer vision](https://github.com/jonkermoo/road-ai), and [vector search](https://github.com/jonkermoo/lexra).
 
 **like** &nbsp; go<br>
-**use** &nbsp; python, luau, typescript, swift, sqlite<br>
-**can use** &nbsp; react, fastapi, postgres, redis, supabase, docker, aws, azure, blender<br>
+**use** &nbsp; python, typescript, sql, swift, luau<br>
+**can use** &nbsp; docker, postgres, redis, react, next.js, node, fastapi, supabase, github actions, opencv, numpy<br>
+**know, can't afford** &nbsp; aws, azure<br>
 **used once, still on my resume** &nbsp; r
 
 [linkedin](https://www.linkedin.com/in/johnnyzhu0) · [email](mailto:zhu.johnny0@gmail.com)
