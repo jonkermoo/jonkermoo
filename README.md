@@ -4,6 +4,8 @@ i interned at ibm and go to umd. i like data, mess with a raspberry pi, make rob
 
 i've touched [distributed systems](https://github.com/jonkermoo/interviewlab), [forensic signal processing](https://github.com/jonkermoo/enfmatch), [computer vision](https://github.com/jonkermoo/road-ai), and [vector search](https://github.com/jonkermoo/lexra).
 
+off the computer, i bench 295 and ride a zx6r.
+
 **like** &nbsp; go<br>
 **use** &nbsp; python, typescript, sql, swift, luau<br>
 **can use** &nbsp; docker, postgres, redis, react, next.js, node, fastapi, supabase, github actions, opencv, numpy<br>
