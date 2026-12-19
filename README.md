@@ -6,6 +6,8 @@ i've touched [distributed systems](https://github.com/jonkermoo/interviewlab), [
 
 off the computer, i bench 295 and ride a zx6r.
 
+**apify** &nbsp; [small tools that turn websites into spreadsheets](https://github.com/jonkermoo/apify-tools)
+
 **like** &nbsp; go<br>
 **use** &nbsp; python, typescript, sql, swift, luau<br>
 **can use** &nbsp; docker, postgres, redis, react, next.js, node, fastapi, supabase, github actions, opencv, numpy<br>
