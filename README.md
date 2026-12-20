@@ -6,7 +6,7 @@ i've touched [distributed systems](https://github.com/jonkermoo/interviewlab), [
 
 off the computer, i bench 295 and ride a zx6r.
 
-**[apify](https://github.com/jonkermoo/apify-tools)**
+**[apis](https://github.com/jonkermoo/apify-tools)**
 
 **like** &nbsp; go<br>
 **use** &nbsp; python, typescript, sql, swift, luau<br>
